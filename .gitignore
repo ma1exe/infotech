@@ -1,0 +1,27 @@
+# Yii runtime files
+/runtime/
+/vendor/
+
+# Assets
+/web/assets/*
+!/web/assets/.gitkeep
+
+# User-specific files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Uploads
+/web/uploads/*
+!/web/uploads/.gitkeep
+
+# Logs
+*.log
+
+# Environment
+.env
